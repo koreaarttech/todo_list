@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "todo": {
+      "title": "Todo Item",
+      "description": "A single task in the todo list",
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "The content of the task"
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the task is finished"
+        },
+        "userId": {
+          "type": "string",
+          "description": "The ID of the user who owns this task"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When the task was created"
+        }
+      },
+      "required": ["text", "completed", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/todos/{todoId}": {
+      "schema": "todo",
+      "description": "Collection of todo items"
+    }
+  }
+}

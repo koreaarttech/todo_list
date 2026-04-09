@@ -1,0 +1,5 @@
+{
+  "name": "Firebase Todo List",
+  "description": "A simple Todo List application demonstrating Firebase Authentication and Firestore integration for students.",
+  "requestFramePermissions": []
+}
